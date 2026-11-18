@@ -1,13 +1,14 @@
 # Présentations EdgeMind avec Claude Slides
 
-Règles de réalisation d'une présentation technique ou commerciale EdgeMind dans un artefact
-Claude Slides. Elles ont été relevées sur trois decks validés par Roland : « Sûreté et
-cybersécurité dans un même modèle » (DGA, 11/2026), « Provexi - Transition IA » (10/2026) et
-« IMdR P23-4 EDF R&D » (23/11/2026, 54 planches). Partir de ce guide et de `deck.css` (même
-dossier) dès la première planche d'un nouveau deck.
+Guide général de réalisation d'une présentation EdgeMind dans un artefact Claude Slides. Il
+ne dépend pas du sujet traité : il fixe la forme, la rédaction et la méthode, dans le cadre
+professionnel EdgeMind. Partir de ce guide et de `deck.css` (même dossier) dès la première
+planche d'un nouveau deck.
 
-Ce guide complète, sans les remplacer : `~/.claude/DOCUMENTS.md` (langue, typographie, titres
-de planches, diagrammes) et `Visual_identity/CLAUDE.md` (palette, logos, illustrations).
+La charte graphique EdgeMind s'applique, sauf indication contraire : palette, logos,
+typographie et illustrations de `Visual_identity/CLAUDE.md`. Les règles de langue et de
+titres de `~/.claude/DOCUMENTS.md` s'appliquent aussi. Ce guide les complète sans les
+remplacer.
 
 Fichiers du dossier :
 
@@ -17,38 +18,25 @@ Fichiers du dossier :
 | `deck.css` | feuille de style de référence, à poser en `project/deck.css` du nouveau deck |
 | `preview.js` | aperçu local d'une planche, clic par clic (chemins à adapter en tête de fichier) |
 
-## 1. Avant d'écrire
+## 1. Choix par défaut
 
-- Lire un deck de référence dans l'artefact (`Artifact`, action `list` puis `read`) pour
-  reprendre ses gabarits, plutôt que travailler de mémoire.
-- Fixer avec Roland : public, durée, part de démonstration, visée (scientifique, commerciale).
-  Le découpage en sections en découle.
-- Positionnement EdgeMind : l'ingénierie d'abord (études, modèles, résultats), le logiciel
-  ensuite. COD3S se présente comme une plateforme mise à disposition avec l'accompagnement,
-  sans prix ni niveaux d'offre (voir `~/Work/EdgeMind/CLAUDE.md`).
-- Propriété de tiers : ne rien montrer qui trahisse des sources internes d'un client ou d'un
-  partenaire. Une comparaison d'outils repose sur des mesures faites sur la version distribuée.
+- Sommaire en frise des sections.
+- Gabarits de planche de section et de planche de sous-section (partie 3) pour rythmer le
+  deck.
+- Une idée s'illustre par un diagramme ou une animation plutôt que par du texte.
+- Une planche, une idée.
 
-## 2. Structure du deck
+## 2. Rédaction
 
-Ordre type :
-
-1. Couverture.
-2. Sommaire (frise des sections).
-3. Sections, chacune ouverte par un intercalaire. Une section longue se découpe en
-   sous-sections, chacune ouverte par une planche de sous-section.
-4. Démonstration (un intercalaire, puis une planche de déroulé).
-5. Perspectives, offre d'accompagnement, échanges.
-
-Une planche, une idée. Une notion qui demande plus de cinq ou six clics se découpe en deux
-planches : principe général, puis exemple.
-
-Progression pédagogique d'une notion technique, validée sur le deck EDF :
-
-1. principe général sur un composant abstrait ;
-2. exemple minimal à deux ou trois composants ;
-3. extension (cas plus riche, interaction entre notions) ;
-4. tableau de synthèse ou de formalisation.
+- Peu de phrases : des idées synthétiques et claires, en quelques mots.
+- Pas de lieu commun, rien qui n'apporte pas à la compréhension. Un texte qu'on peut retirer
+  sans perte se retire.
+- Aucune phrase d'accroche sous le titre. Ce qui commente la planche va dans les notes
+  orateur.
+- Titre nominal, court, en capitales, sans article initial, sans « ce que », « comment »,
+  « pourquoi ».
+- Formules mathématiques en rendu de type LaTeX, intégrées à la police du document (recette
+  en partie 3).
 
 ## 3. Charte visuelle
 
@@ -70,16 +58,13 @@ Canevas 1920 × 1080. Police Open Sans (400, 600, 700, 800).
 
 Règles de composition :
 
-- Titre nominal, court, sans article initial, sans « ce que », « comment », « pourquoi ».
-- Aucune phrase d'accroche sous le titre. Ce qui commente la planche va dans les notes.
 - Pas de puces nues : des pastilles rondes à icône (60 px, fond de couleur, icône blanche en
   trait de 2 px) devant un texte court.
-- Pas de légende de bas de planche du type « outil : détail ».
-- Ne pas montrer ce qu'un outil ne fait pas.
 - Illustrations riches plutôt que plates : plusieurs teintes de la palette, superposition de
   formes (plaque de fond, corps, rehaut, accent).
 - Captures d'écran : classe `.shot` (coins arrondis, ombre).
-- Formules : rendu de type LaTeX dans la police du document. Recette : Typst avec
+- Formules : rendu de type LaTeX dans la police du document, jamais du texte bricolé.
+  Recette : Typst avec
   `--font-path ~/Work/EdgeMind/Visual_identity/font_opensans`,
   `#show math.equation: set text(font: ("Open Sans", "Latin Modern Math"))`, variables en
   `#let v(x) = text(style: "italic", x)`, sortie SVG téléversée comme asset et posée en
@@ -193,4 +178,3 @@ largement en dessous : regrouper le dessin dans un seul `<svg>` par calque.
 - Notes orateur cohérentes avec le déroulé au clic.
 - Aucun texte sous 24 px, aucune phrase d'accroche sous un titre.
 - Français accentué, pas de cadratin, lexique de `DOCUMENTS.md` respecté.
-- Chiffres cités : chacun rattaché à une mesure ou à une étude identifiable.
