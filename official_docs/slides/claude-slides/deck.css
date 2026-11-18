@@ -1,0 +1,69 @@
+body { font-family: 'Open Sans', Arial, sans-serif; color: #1F416D; }
+section { background: #F7F9FC; padding: 196px 128px 110px; display: flex; flex-direction: column; justify-content: center; gap: 32px; }
+h3 { font-size: 30px; font-weight: 700; line-height: 1.2; letter-spacing: 0.5px; text-transform: uppercase; color: #1F416D; }
+p { font-size: 28px; line-height: 1.35; }
+.title { position: absolute; top: 64px; left: 128px; width: 1664px; font-size: 80px; font-weight: 700; line-height: 1.1; color: #EF7B26; }
+.source { font-size: 24px; color: #4A5D7A; }
+.small { font-size: 24px; font-weight: 600; color: #1F416D; }
+.contact { font-size: 32px; font-weight: 600; color: #1F416D; }
+.cols { display: flex; flex-direction: row; gap: 40px; }
+.col { flex: 1; display: flex; flex-direction: column; gap: 24px; }
+.card { flex: 1; background: #EEF2F8; border-radius: 28px; box-shadow: -4px 6px 10px #14213D59; padding: 30px 34px; display: flex; flex-direction: column; gap: 14px; }
+.card-blue { flex: 1; background: #1F416D; border-radius: 28px; box-shadow: -4px 6px 10px #14213D59; padding: 30px 34px; display: flex; flex-direction: column; gap: 14px; }
+.card-blue h3 { color: #F7F9FC; }
+.card-blue .txt { color: #F7F9FC; }
+.card-blue ul { color: #F7F9FC; }
+.card-orange { flex: 1; background: #FCE8D8; border-radius: 28px; box-shadow: -4px 6px 10px #14213D59; padding: 30px 34px; display: flex; flex-direction: column; gap: 14px; }
+.txt { font-size: 30px; line-height: 1.35; color: #1F416D; }
+.txt26 { font-size: 28px; line-height: 1.35; color: #1F416D; }
+.num { font-size: 88px; font-weight: 800; line-height: 1; color: #1F416D; }
+.num-o { font-size: 88px; font-weight: 800; line-height: 1; color: #C85A0E; }
+.unit { font-size: 26px; color: #1F416D; }
+ul { font-size: 28px; line-height: 1.35; padding-left: 36px; display: flex; flex-direction: column; gap: 12px; color: #1F416D; }
+.list28 { font-size: 28px; }
+.list26 { font-size: 28px; gap: 10px; }
+.row { display: flex; flex-direction: row; gap: 20px; align-items: center; }
+.rowtop { display: flex; flex-direction: row; gap: 28px; align-items: stretch; }
+.step { flex: 1; background: #1F416D; border-radius: 24px; box-shadow: -4px 6px 10px #14213D59; padding: 24px 22px; display: flex; flex-direction: column; gap: 10px; }
+.step h3 { color: #F7F9FC; font-size: 27px; }
+.step .txt { color: #F7F9FC; font-size: 27px; }
+.out { flex: 1; background: #FBFCFE; border: 4px solid #EF7B26; border-radius: 24px; box-shadow: -4px 6px 10px #14213D59; padding: 18px 22px; }
+.out .txt { font-size: 27px; }
+.arrow { width: 56px; height: 30px; background: #EF7B26; }
+.arrow-b { width: 56px; height: 30px; background: #1F416D; }
+.box { background: #FBFCFE; border: 3px solid #1F416D; border-radius: 16px; padding: 14px 18px; }
+.box .txt { font-size: 27px; }
+.box-o { background: #FCE8D8; border: 3px solid #EF7B26; border-radius: 16px; padding: 14px 18px; }
+.box-o .txt { font-size: 27px; }
+.zone { flex: 1; background: #DCE5F2; border-radius: 28px; box-shadow: -4px 6px 10px #14213D59; padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; }
+.zone h3 { font-size: 26px; }
+.pill { font-size: 24px; font-weight: 600; background: #1F416D; color: #F7F9FC; padding: 6px 16px; border-radius: 20px; align-self: flex-start; }
+.pill-o { font-size: 24px; font-weight: 600; background: #EF7B26; color: #14213D; padding: 6px 16px; border-radius: 20px; align-self: flex-start; }
+table { font-size: 28px; color: #1F416D; width: 100%; }
+th { color: #1F416D; }
+.shot { border-radius: 16px; box-shadow: -4px 6px 10px #14213D59; }
+.foot { position: absolute; left: 128px; top: 990px; width: 1664px; height: 56px; display: flex; flex-direction: row; align-items: center; justify-content: space-between; }
+.flogo { width: 152px; height: 46px; object-fit: contain; }
+.fdev { font-size: 24px; color: #1F416D; }
+.fnum { font-size: 24px; color: #1F416D; width: 152px; text-align: right; }
+.foot-d .fdev { color: #C9D4E6; }
+.foot-d .fnum { color: #C9D4E6; }
+.placeholder { background: #FBFCFE; border: 4px dashed #EF7B26; border-radius: 28px; padding: 26px 30px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+.cover { padding: 0; }
+.cover-panel { position: absolute; top: 72px; left: 128px; width: 1664px; height: 380px; display: flex; flex-direction: column; gap: 20px; align-items: center; justify-content: center; background: linear-gradient(135deg, #1F416D 0%, #2E5A8F 100%); border-radius: 48px; box-shadow: -4px 6px 12px #14213D73; }
+.cover-title { font-size: 80px; font-weight: 800; line-height: 1.1; letter-spacing: 2px; text-align: center; color: #F7F9FC; }
+.cover-sub { font-size: 52px; font-weight: 700; line-height: 1.1; letter-spacing: 2px; text-align: center; color: #EF7B26; }
+.cover-date { position: absolute; top: 812px; left: 560px; width: 800px; font-size: 40px; text-align: center; color: #1F416D; }
+.cover-name { position: absolute; top: 880px; left: 560px; width: 800px; font-size: 40px; text-align: center; color: #EF7B26; }
+.sec { background: #1F416D; padding: 0; }
+.sec-ico { position: absolute; top: 300px; left: 128px; width: 120px; height: 120px; display: flex; flex-direction: row; align-items: center; justify-content: center; background: #EF7B26; border-radius: 256px; }
+.sec-bar { position: absolute; top: 476px; left: 128px; width: 200px; height: 12px; background: #EF7B26; border-radius: 6px; }
+.sec-title { position: absolute; top: 520px; left: 128px; width: 1664px; font-size: 96px; font-weight: 800; line-height: 1.1; color: #F7F9FC; }
+.sec-sub { position: absolute; top: 660px; left: 128px; width: 1500px; font-size: 36px; font-weight: 600; color: #C9D4E6; }
+.fragment { opacity: 0; transition: opacity 0.4s; }
+.fragment.visible { opacity: 1; }
+.subsec { background: #DCE5F2; padding: 0; }
+.sub-ico { position: absolute; top: 300px; left: 128px; width: 120px; height: 120px; display: flex; flex-direction: row; align-items: center; justify-content: center; background: #1F416D; border-radius: 256px; box-shadow: -4px 6px 10px #14213D59; }
+.sub-bar { position: absolute; top: 476px; left: 128px; width: 200px; height: 12px; background: #EF7B26; border-radius: 6px; }
+.sub-title { position: absolute; top: 520px; left: 128px; width: 1664px; font-size: 96px; font-weight: 800; line-height: 1.1; color: #1F416D; }
+.sub-crumb { position: absolute; top: 660px; left: 128px; width: 1500px; font-size: 36px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: #C85A0E; }
