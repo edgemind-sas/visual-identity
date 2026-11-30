@@ -141,6 +141,13 @@ Fragments :
 - Un fragment ajoute, il ne retire pas. Pour remplacer un état, superposer un calque de
   niveau planche qui redessine la zone (fond opaque `#FBFCFE` sur la partie à recouvrir).
 
+Un `<div>` qui contient plus de 24 éléments en `position:absolute` (descendants compris)
+disparaît à l'affichage, avec tout ce qu'il porte : constaté le 21/11/2026 sur les planches de
+courbes du deck IMdR, dont le panneau entier manquait alors que l'aperçu local était correct.
+Un panneau de graphique ne garde donc que son `<svg>` ; ses étiquettes vont dans des calques
+frères superposés (`<div>` de mêmes position et taille, enfants directs de `<section>`), de
+20 éléments au plus chacun.
+
 Limites qui figent une planche en lecture seule dans l'éditeur (Roland ne peut alors plus la
 retoucher à la main) : plus de 200 boîtes, plus de 15 `<div>` imbriqués, plus de 24 enfants
 positionnés dans un même `<div>` (descendants des calques compris), texte de plus de 20 000
