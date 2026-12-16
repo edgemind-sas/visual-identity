@@ -568,5 +568,5 @@ Pour créer votre propre rapport :
 
 ---
 
-**EdgeMind S.A.S.** - 23 rue du Départ, Boite 37, 75014 Paris
+**EdgeMind S.A.S.** - 23 rue du Départ, Boîte 37, 75014 Paris
 SIRET : 799 582 945 00017 - Version du template : 1.0 (2026-01-27)

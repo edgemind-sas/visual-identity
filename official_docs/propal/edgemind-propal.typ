@@ -266,11 +266,11 @@
     footer: align(center)[
       #par(leading: 0.3em)[
         #text(size: 6pt, weight: "bold")[
-          #text(fill: em-logo-blue)[Edge]#text(fill: em-logo-orange)[Mind] - 23 rue du Départ, Boite 37, 75014 Paris
+          #text(fill: em-logo-blue)[Edge]#text(fill: em-logo-orange)[Mind] - 23 rue du Départ, Boîte 37, 75014 Paris
         ]
         #linebreak()
         #text(size: 6pt)[
-          Société à Actions Simplifiée au capital de 10000 € - R.C.S. Paris - SIRET : 799 582 945 00017 / APE : 7022Z
+          Société par Actions Simplifiée au capital de 10000 € - R.C.S. Paris - SIRET : 799 582 945 00017 / APE : 7022Z
         ]
       ]
     ],
