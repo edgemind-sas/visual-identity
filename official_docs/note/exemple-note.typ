@@ -5,6 +5,7 @@
 
 #show: edgemind-note.with(
   title: "Titre de la note",
+  kind: "Note technique",
   subtitle: "Sous-titre facultatif",
   header-text: [Contexte facultatif, aligné à droite \ (appel à projets, client, programme)],
   meta: [Prénom Nom, EdgeMind · 30 novembre 2026],

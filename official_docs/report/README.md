@@ -570,3 +570,27 @@ Pour créer votre propre rapport :
 
 **EdgeMind S.A.S.** - 23 rue du Départ, Boîte 37, 75014 Paris
 SIRET : 799 582 945 00017 - Version du template : 1.0 (2026-01-27)
+
+## Page de garde et style (refonte du 16/12/2026)
+
+La mise en page reprend la charte des présentations Claude Slides (`slides/claude-slides/`).
+
+Page de garde, paramètre `cover-style` :
+
+| Valeur | Rendu |
+|---|---|
+| `"full"` (défaut) | zone de titre bleue à fond perdu, logo blanc |
+| `"light"` | page blanche, bande bleue en marge, logo en couleur |
+
+Les deux styles partagent la même grille : logo, type de document (`kind`), titre, filet orange,
+sous-titre, résumé (`abstract`) et informations documentaires gardent la même position. Le logo
+du client (`logo-right`) se place en bas à droite. Le style `"full"` demande le logo blanc
+(`logo-left-white`, fichier `logo_edgemind_original_white.png` à copier avec `logos/`).
+
+Pages intérieures :
+
+- en-tête avec le titre du document (`header-title` pour un titre court) et la référence ;
+- chapitre numéroté dans une pastille bleue, sections à numéro orange ;
+- tableaux à en-tête bleu et lignes alternées, légende « Tableau N. » sous le tableau ;
+- encadrés `#em-callout[À retenir][Texte.]` et `#em-callout(kind: "info")[Hypothèse][Texte.]` ;
+- pied de page avec le logo, la devise et le numéro de page.
