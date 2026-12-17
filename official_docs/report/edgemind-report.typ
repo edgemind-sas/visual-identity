@@ -155,6 +155,18 @@
   ],
 )
 
+// Table of contents entry. Going back up a level (x.x.x to x.x or x, x.x to x)
+// opens the list; entries of the same branch stay closer. The state holds the
+// level of the previous entry shown, so headings hidden by `depth` do not count.
+#let _em-outline-prev = state("em-outline-prev", 0)
+#let _em-outline-entry(it) = context {
+  let is-heading = it.element.func() == heading
+  let gap = if is-heading and it.level == 1 { 1.5em }
+    else if is-heading and _em-outline-prev.get() > it.level { 1.15em }
+    else { 0.8em }
+  block(above: gap, below: 0.8em, { _em-outline-prev.update(it.level); it })
+}
+
 // Main template function
 #let edgemind-report(
   // Document metadata
@@ -287,6 +299,7 @@
   set heading(numbering: "1.1")
 
   // Table of contents styling (outline): match heading colors (H1 + H2 in blue)
+  show outline.entry: _em-outline-entry
   show outline.entry.where(level: 1): it => {
     text(fill: em-logo-orange, weight: "bold")[#it]
   }
