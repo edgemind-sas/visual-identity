@@ -363,7 +363,7 @@
     // Same gap to the content as level 2: Typst scales em by 1.2 in level 2
     // headings and by 1 in level 3, hence 1.2 x 1em.
     block(
-      above: 2em,
+      above: 2.3em,
       below: 1.2em,
       text(size: 13pt, weight: "bold")[
         #if it.numbering != none {
