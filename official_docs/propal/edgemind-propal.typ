@@ -360,6 +360,11 @@
   // Lists: dashes on paper documents (dots are for slides), orange then grey
   set list(marker: (text(fill: em-logo-orange, weight: "bold", "-"), text(fill: em-muted, weight: "bold", "-")), indent: 0.6em, body-indent: 0.6em)
 
+  // A list stays close to the sentence that introduces it (usually ending
+  // with a colon): small gap above, regular paragraph gap below.
+  show list: set block(above: 0.7em)
+  show enum: set block(above: 0.7em)
+
   // Figures and tables: force full "Figure" word for both captions and refs
   // (Typst's French locale would otherwise abbreviate references to "Fig.").
   set figure(supplement: [Figure])

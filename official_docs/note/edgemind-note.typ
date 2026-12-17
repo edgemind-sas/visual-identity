@@ -80,6 +80,11 @@
   set list(indent: 0.6em, body-indent: 0.5em, marker: (text(fill: em-logo-orange, weight: "bold", "-"), text(fill: em-muted, weight: "bold", "-")))
   set enum(indent: 0.6em, body-indent: 0.5em)
 
+  // A list stays close to the sentence that introduces it (usually ending
+  // with a colon): small gap above, regular paragraph gap below.
+  show list: set block(above: 0.6em)
+  show enum: set block(above: 0.6em)
+
   let logo-content = if type(logo) == str { image(logo, height: 0.85cm) } else { logo }
 
   set page(
