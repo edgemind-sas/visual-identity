@@ -343,8 +343,8 @@
     ]
   }
 
-  // Lists: orange bullets, dash on the second level
-  set list(marker: (text(fill: em-logo-orange, weight: "bold")[•], text(fill: em-logo-orange)[--]), indent: 0.6em, body-indent: 0.6em)
+  // Lists: dashes on paper documents (dots are for slides), orange then grey
+  set list(marker: (text(fill: em-logo-orange, weight: "bold", "-"), text(fill: em-muted, weight: "bold", "-")), indent: 0.6em, body-indent: 0.6em)
 
   // Figures and tables: force full "Figure" word for both captions and refs
   // (Typst's French locale would otherwise abbreviate references to "Fig.").

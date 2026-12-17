@@ -76,7 +76,8 @@
   set document(title: title, author: author)
   set text(font: "Open Sans", size: 10pt, lang: lang, fill: em-text, hyphenate: false)
   set par(justify: true, leading: 0.58em, spacing: 0.8em)
-  set list(indent: 0.6em, body-indent: 0.5em, marker: text(fill: em-logo-orange, weight: "bold")[•])
+  // Lists: dashes on paper documents (dots are for slides), orange then grey
+  set list(indent: 0.6em, body-indent: 0.5em, marker: (text(fill: em-logo-orange, weight: "bold", "-"), text(fill: em-muted, weight: "bold", "-")))
   set enum(indent: 0.6em, body-indent: 0.5em)
 
   let logo-content = if type(logo) == str { image(logo, height: 0.85cm) } else { logo }
