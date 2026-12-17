@@ -346,7 +346,7 @@
   // Section style (level 2 headings)
   show heading.where(level: 2): it => {
     block(
-      above: 1.5em,
+      above: 2.1em, // stays larger than the gap above level 3
       below: 1em,
       text(size: 16pt, weight: "bold", fill: em-logo-blue)[
         #if it.numbering != none {
