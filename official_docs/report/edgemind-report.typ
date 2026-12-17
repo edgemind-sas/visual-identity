@@ -347,9 +347,11 @@
 
   // Subsection style (level 3 headings)
   show heading.where(level: 3): it => {
+    // Same gap to the content as level 2: Typst scales em by 1.2 in level 2
+    // headings and by 1 in level 3, hence 1.2 x 1em.
     block(
       above: 2em,
-      below: 0.75em,
+      below: 1.2em,
       text(size: 13pt, weight: "bold")[
         #if it.numbering != none {
           counter(heading).display()

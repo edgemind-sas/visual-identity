@@ -125,6 +125,12 @@
     v(0.7em, weak: true)
     block(below: 0.5em, text(size: 10.5pt, weight: "bold", fill: em-logo-blue, it.body))
   }
+  // Same gap to the content as level 2: Typst scales em by 1.2 in level 2
+  // headings and by 1 in level 3, hence 1.2 x 0.5em.
+  show heading.where(level: 3): it => {
+    v(0.7em, weak: true)
+    block(below: 0.6em, text(size: 10pt, weight: "bold", fill: em-logo-blue, it.body))
+  }
 
   // Tables: light rules, no justification, no hyphenation.
   set table(stroke: none, inset: (x: 6pt, y: 5pt), align: left)

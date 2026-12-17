@@ -332,7 +332,9 @@
 
   // Heading level 3: black 12pt bold
   show heading.where(level: 3): it => {
-    block(above: 1em, below: 0.5em)[
+    // Same gap to the content as level 2: Typst scales em by 1.2 in level 2
+    // headings and by 1 in level 3, hence 1.2 x 0.8em.
+    block(above: 1em, below: 0.96em)[
       #text(size: 12pt, weight: "bold")[
         #if it.numbering != none {
           counter(heading).display()
